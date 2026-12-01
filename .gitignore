@@ -1,0 +1,23 @@
+# Eclipse
+.metadata/
+**/.metadata/
+.settings/
+.project
+.classpath
+
+# Maven
+target/
+
+# Test reports
+test-output/
+allure-results/
+allure-report/
+
+# Allure CLI installation
+.allure/
+
+# Node dependencies
+node_modules/
+
+# Logs
+*.log

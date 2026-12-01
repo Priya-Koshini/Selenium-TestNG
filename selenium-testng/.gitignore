@@ -1,0 +1,20 @@
+# Eclipse workspace files
+.metadata/
+.settings/
+.project
+.classpath
+
+# Maven generated files
+target/
+
+# Test reports
+test-output/
+allure-results/
+allure-report/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
